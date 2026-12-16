@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Speech Memorizer — Memorize Any Speech Fast with 3-Level Fade &amp; Recall + AI Cue Cards</title>
+  <meta name="description" content="Memorize wedding toasts, class presentations, business pitches, and job interview answers fast using 3-level fade & recall, printable cue cards, and a free Speech Time Calculator." />
+  <link rel="canonical" href="https://speechmemorizer.github.io/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Speech Memorizer",
+    "url": "https://speechmemorizer.com/",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "description": "AI speech memorizer with 3-level fade & recall trainer, printable speech cue cards, and free Speech Time Calculator."
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #fdfbf7;
+      --surface: #ffffff;
+      --ink: #1c1b18;
+      --ink-2: #57534e;
+      --border: #e5e2da;
+      --acc: #0f766e;
+      --acc-hover: #0d5e58;
+      --soft: #e6f4f1;
+      --warm: #fef3c7;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    a { color: var(--acc); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1000px; margin: 0 auto; padding: 0 22px; }
+    header {
+      background: rgba(253, 251, 247, 0.92);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 66px; gap: 16px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.1rem; color: var(--ink); }
+    .brand:hover { text-decoration: none; }
+    .nav-links { display: flex; gap: 18px; font-size: 0.94rem; }
+    .nav-links a { color: var(--ink-2); font-weight: 500; }
+    .nav-links a:hover { color: var(--ink); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 11px 20px; border-radius: 10px; font-weight: 600; font-size: 0.95rem;
+      background: var(--acc); color: #ffffff; border: 1px solid var(--acc);
+    }
+    .btn:hover { background: var(--acc-hover); text-decoration: none; }
+    .btn-ghost { background: var(--surface); color: var(--ink); border: 1px solid var(--border); }
+    .btn-ghost:hover { background: #f2efe8; }
+    .hero { padding: 60px 0 38px; }
+    .badge {
+      display: inline-block; background: var(--soft); color: var(--acc);
+      padding: 5px 12px; border-radius: 999px; font-size: 0.82rem; font-weight: 700;
+      letter-spacing: 0.02em; text-transform: uppercase;
+    }
+    h1 { font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1.15; letter-spacing: -0.025em; margin: 16px 0 14px; }
+    .lead { font-size: 1.08rem; color: var(--ink-2); max-width: 720px; margin: 0 0 24px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    section { padding: 26px 0; }
+    h2 { font-size: 1.5rem; letter-spacing: -0.015em; margin: 0 0 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--ink-2); font-size: 0.94rem; }
+    .step-num { font-size: 0.78rem; font-weight: 800; color: var(--acc); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px; }
+    ul.links { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    ul.links li { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 13px 16px; }
+    footer { border-top: 1px solid var(--border); margin-top: 40px; padding: 28px 0 44px; color: var(--ink-2); font-size: 0.9rem; }
+    .footer-flex { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; }
+    @media (max-width: 640px) { .nav-links { display: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="https://speechmemorizer.com/" rel="noopener">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="32" height="32" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#0F766E"/><rect x="116" y="96" width="280" height="320" rx="40" fill="none" stroke="#FFFFFF" stroke-width="28"/><line x1="176" y1="184" x2="336" y2="184" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round"/><line x1="176" y1="256" x2="300" y2="256" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round"/><circle cx="192" cy="328" r="18" fill="#FEF3C7"/><line x1="236" y1="328" x2="336" y2="328" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round"/></svg>
+        <span>Speech Memorizer</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#method">3-Level Method</a>
+        <a href="#deadlines">Use Cases</a>
+        <a href="#resources">Resources</a>
+        <a href="https://github.com/speechmemorizer/awesome-public-speaking-tools">Awesome List</a>
+      </nav>
+      <a class="btn" href="https://speechmemorizer.com/" rel="noopener">Try Free Preview →</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">Free 35% Preview · Pay Once · No Subscription</span>
+      <h1>Memorize Any Speech Fast with AI Cue Cards</h1>
+      <p class="lead">
+        Paste your wedding toast, class presentation, business pitch, or interview answer into
+        <a href="https://speechmemorizer.com/" rel="noopener"><strong>SpeechMemorizer.com</strong></a> to generate a clear idea-to-idea blueprint,
+        practice with a 3-level progressive fade &amp; recall trainer, and print pocket cue cards in 20 seconds.
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="https://speechmemorizer.com/" rel="noopener">Open Speech Memorizer</a>
+        <a class="btn btn-ghost" href="https://speechmemorizer.com/speech-time-calculator" rel="noopener">Free Speech Time Calculator</a>
+        <a class="btn btn-ghost" href="https://github.com/speechmemorizer/awesome-public-speaking-tools">Awesome Speaking Tools</a>
+      </div>
+    </section>
+
+    <section id="method">
+      <h2>How 3-Level Fade &amp; Recall Works</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="step-num">Step 01</div>
+          <h3>Check Speaking Time First</h3>
+          <p>Paste your draft into the free <a href="https://speechmemorizer.com/speech-time-calculator" rel="noopener">Speech Time Calculator</a> to measure slow, conversational, and brisk delivery times before memorizing.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">Step 02</div>
+          <h3>Progressive Word Removal</h3>
+          <p>Step through 3 recall levels—from light keyword blanks to first-letter prompts and full cue-card recall—so transitions stick naturally.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">Step 03</div>
+          <h3>Drill Weak Parts &amp; Print Cards</h3>
+          <p>Repeat only the beats where you hesitate, then print clean pocket cue cards to deliver confidently off the page.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="deadlines">
+      <h2>Built for Real Speaking Deadlines</h2>
+      <div class="grid">
+        <div class="card"><h3>Wedding Speeches &amp; Toasts</h3><p>Deliver heartfelt Best Man or Maid of Honor toasts with eye contact instead of staring at a phone.</p></div>
+        <div class="card"><h3>Class Presentations</h3><p>Lock down structure and slide transitions without reading notes word for word.</p></div>
+        <div class="card"><h3>Business Pitches</h3><p>Hit 3-minute and 5-minute demo limits crisply with pre-checked WPM pacing.</p></div>
+        <div class="card"><h3>Job Interviews (STAR)</h3><p>Rehearse behavioral stories so they come across calm, structured, and natural.</p></div>
+        <div class="card"><h3>Debate Speeches</h3><p>Retain claims, evidence, and signposts cleanly under competition timers.</p></div>
+        <div class="card"><h3>Audition Monologues</h3><p>Practice verbatim recall quickly before stepping into the room.</p></div>
+      </div>
+    </section>
+
+    <section id="resources">
+      <h2>Tools &amp; Further Reading</h2>
+      <ul class="links">
+        <li><a href="https://speechmemorizer.com/" rel="noopener"><strong>SpeechMemorizer.com</strong></a> — Free 35% preview with no sign-up, 3-level fade &amp; recall trainer, and printable cue cards.</li>
+        <li><a href="https://speechmemorizer.com/speech-time-calculator" rel="noopener"><strong>Free Speech Time Calculator</strong></a> — Convert any script word count into exact speaking minutes at 110–160 WPM.</li>
+        <li><a href="https://speechmemorizer.com/pricing" rel="noopener"><strong>Simple Pay-Once Pricing</strong></a> — Unlock full speeches once with zero recurring subscriptions.</li>
+        <li><a href="https://indie-web-tools.blogspot.com/2026/12/memorize-speech-fast-cue-cards.html" rel="noopener"><strong>Full Guide: How to Memorize a Speech Fast (Indie Web Tools Blog)</strong></a> — Step-by-step active recall walkthrough.</li>
+        <li><a href="https://sites.google.com/view/speechmemorizer/" rel="noopener"><strong>Speech Memorizer Quick Guide Hub (Google Sites)</strong></a> — Overview of rehearsal workflows and timing tools.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-flex">
+      <div>© 2026 <a href="https://speechmemorizer.com/" rel="noopener">SpeechMemorizer.com</a> — Memorize Any Speech Fast</div>
+      <div>
+        <a href="https://github.com/speechmemorizer">GitHub Org</a> ·
+        <a href="https://github.com/speechmemorizer/awesome-public-speaking-tools">Awesome Speaking Tools</a> ·
+        <a href="https://speechmemorizer.com/speech-time-calculator">Time Calculator</a> ·
+        <a href="https://indie-web-tools.blogspot.com/">Indie Web Tools Blog</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
